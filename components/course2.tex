@@ -1,0 +1,494 @@
+\clearpage
+\section[Báo cáo khóa học Introduction to Generative AI]{BÁO CÁO TÌM HIỂU KHÓA HỌC INTRODUCTION TO GENERATIVE AI}
+
+\subsection{Mở đầu}
+
+Trong bối cảnh trí tuệ nhân tạo đang phát triển rất nhanh, Generative AI đã trở thành một trong những công nghệ nổi bật nhất hiện nay. Khóa học Introduction to Generative AI của Google giúp người học mới có cái nhìn tổng quan, dễ hiểu và có hệ thống về bản chất của Generative AI, cách nó hoạt động, các loại mô hình phổ biến, cũng như những ứng dụng thực tế trong nhiều lĩnh vực.
+
+Sau khi hoàn thành khóa học, em hiểu rõ hơn rằng Generative AI không chỉ là một “trào lưu công nghệ”, mà là một bước tiến quan trọng trong lĩnh vực AI, cho phép máy tính tạo ra nội dung mới như văn bản, hình ảnh, âm thanh, video và mã nguồn. Đây là điểm khác biệt lớn so với các hệ thống AI truyền thống vốn chủ yếu dùng để phân loại, dự đoán hoặc nhận diện.
+
+\subsection{Mục tiêu và nội dung chính của khóa học}
+
+Khóa học tập trung vào các nội dung cốt lõi sau:
+
+\begin{itemize}
+    \item Định nghĩa Generative AI
+    \item Giải thích cách Generative AI hoạt động
+    \item Phân biệt Generative AI với các dạng AI truyền thống
+    \item Tìm hiểu về Machine Learning, Deep Learning, Foundation Models
+    \item Tìm hiểu các loại mô hình như:
+    \begin{itemize}
+        \item text-to-text
+        \item text-to-image
+        \item text-to-video
+        \item text-to-task
+    \end{itemize}
+    \item Hiểu các ứng dụng thực tế của Generative AI trong:
+    \begin{itemize}
+        \item tạo nội dung
+        \item lập trình
+        \item hỗ trợ doanh nghiệp
+        \item tìm kiếm thông tin
+        \item chăm sóc khách hàng
+    \end{itemize}
+    \item Làm quen với hệ sinh thái công cụ của Google Cloud như:
+    \begin{itemize}
+        \item Vertex AI Studio
+        \item Vertex AI Agent Builder
+        \item Gemini
+        \item Model Garden
+    \end{itemize}
+\end{itemize}
+
+\subsection{Những kiến thức nền tảng em học được}
+
+\subsubsection{AI là gì?}
+
+Khóa học bắt đầu bằng việc giải thích Artificial Intelligence (AI) là một nhánh của khoa học máy tính, tập trung vào việc xây dựng các hệ thống có khả năng:
+\begin{itemize}
+    \item suy luận
+    \item học hỏi
+    \item hành động một cách tự động
+\end{itemize}
+
+Qua đó, em hiểu rằng AI là khái niệm lớn nhất, bao trùm nhiều hướng tiếp cận và công nghệ khác nhau.
+
+\subsubsection{Machine Learning là gì?}
+
+Machine Learning (ML) là một nhánh con của AI. Thay vì lập trình chi tiết từng quy tắc cho máy, con người cung cấp dữ liệu để mô hình tự học từ dữ liệu đó.
+
+Điểm em học được ở đây là:
+\begin{itemize}
+    \item mô hình ML được huấn luyện từ dữ liệu đầu vào
+    \item sau khi huấn luyện, mô hình có thể dự đoán trên dữ liệu mới chưa từng gặp
+    \item ML giúp máy tính “học” mà không cần lập trình tường minh từng bước
+\end{itemize}
+
+\subsubsection{Phân biệt AI, Machine Learning và Generative AI}
+
+Một trong những điều quan trọng nhất em học được là mối quan hệ phân cấp:
+
+\begin{itemize}
+    \item AI là lĩnh vực lớn
+    \item Machine Learning là một phần của AI
+    \item Deep Learning là một phần của Machine Learning
+    \item Generative AI là một phần của Deep Learning
+\end{itemize}
+
+Điều này giúp em không còn nhầm lẫn giữa các khái niệm thường bị dùng lẫn lộn trong thực tế.
+
+\subsection{Các hình thức học máy cơ bản}
+
+\subsubsection{Supervised Learning}
+
+Khóa học giải thích rằng supervised learning là học có giám sát, nghĩa là mô hình được huấn luyện bằng dữ liệu có nhãn.
+
+Ví dụ:
+\begin{itemize}
+    \item dự đoán tiền tip dựa trên hóa đơn và loại đơn hàng
+    \item phân loại spam / không spam
+\end{itemize}
+
+Điều em hiểu được:
+\begin{itemize}
+    \item dữ liệu có nhãn sẽ giúp mô hình học mối liên hệ giữa đầu vào và đầu ra
+    \item mô hình sẽ so sánh dự đoán với kết quả đúng để giảm sai số (error)
+\end{itemize}
+
+\subsubsection{Unsupervised Learning}
+
+Unsupervised learning là học không giám sát, sử dụng dữ liệu không có nhãn.
+
+Mục tiêu chính là:
+\begin{itemize}
+    \item khám phá cấu trúc ẩn trong dữ liệu
+    \item nhóm các dữ liệu tương đồng thành cụm (clustering)
+\end{itemize}
+
+Điều này giúp em thấy rằng không phải mọi bài toán AI đều cần dữ liệu gắn nhãn sẵn.
+
+\subsubsection{Semi-supervised Learning}
+
+Khóa học cũng đề cập đến semi-supervised learning, tức là:
+\begin{itemize}
+    \item sử dụng một ít dữ liệu có nhãn
+    \item kết hợp với nhiều dữ liệu không nhãn
+\end{itemize}
+
+Cách học này rất hữu ích vì trong thực tế, dữ liệu có nhãn thường khó thu thập và tốn chi phí.
+
+\subsection{Deep Learning và mạng nơ-ron nhân tạo}
+
+Một nội dung rất quan trọng em học được là Deep Learning.
+
+Deep Learning là phương pháp học máy sử dụng Artificial Neural Networks (mạng nơ-ron nhân tạo), lấy cảm hứng từ cách hoạt động của não người. Các mô hình deep learning có nhiều lớp neuron, nhờ đó có thể học được những mẫu phức tạp hơn ML truyền thống.
+
+Ý nghĩa em rút ra:
+\begin{itemize}
+    \item deep learning là nền tảng quan trọng để tạo ra các hệ thống AI hiện đại
+    \item Generative AI hoạt động hiệu quả chủ yếu nhờ vào deep learning
+\end{itemize}
+
+\subsection{Generative AI là gì?}
+
+Theo định nghĩa chính thức trong khóa học:
+
+Generative AI là một loại trí tuệ nhân tạo có khả năng tạo ra nội dung mới dựa trên những gì nó đã học từ dữ liệu hiện có.
+
+Nội dung mới đó có thể là:
+\begin{itemize}
+    \item văn bản
+    \item hình ảnh
+    \item âm thanh
+    \item video
+    \item mã nguồn
+    \item dữ liệu tổng hợp
+\end{itemize}
+
+Đây là phần em thấy giá trị nhất của khóa học, vì nó giúp phân biệt rõ:
+\begin{itemize}
+    \item AI truyền thống thường dùng để phân loại, dự đoán
+    \item còn Generative AI dùng để tạo sinh nội dung mới
+\end{itemize}
+
+\subsection{Cách Generative AI hoạt động}
+
+Khóa học mô tả Generative AI hoạt động theo quy trình cơ bản:
+
+\begin{enumerate}
+    \item Huấn luyện (training) trên dữ liệu có sẵn
+    \item Học các patterns và structure của dữ liệu
+    \item Tạo ra một statistical model
+    \item Khi nhận prompt, mô hình dự đoán phản hồi phù hợp nhất
+    \item Sinh ra nội dung mới tương tự kiểu dữ liệu đã học
+\end{enumerate}
+
+Điều em học được:
+\begin{itemize}
+    \item Generative AI không “nghĩ” như con người
+    \item nó hoạt động bằng cách học mẫu và dự đoán xác suất đầu ra phù hợp nhất
+\end{itemize}
+
+Ví dụ:
+\begin{itemize}
+    \item với câu “I’m making a sandwich with peanut butter and …”
+    \item mô hình có thể dự đoán từ tiếp theo là “jelly”
+\end{itemize}
+
+Từ đó em hiểu rằng các mô hình ngôn ngữ lớn thực chất là các hệ thống pattern matching rất mạnh.
+
+\subsection{Phân biệt Generative Model và Discriminative Model}
+
+Khóa học giúp em phân biệt hai loại mô hình:
+
+\subsubsection{Discriminative Model}
+
+\begin{itemize}
+    \item dùng để phân loại hoặc dự đoán nhãn
+    \item ví dụ:
+    \begin{itemize}
+        \item đây là chó hay mèo?
+        \item email này là spam hay không?
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Generative Model}
+
+\begin{itemize}
+    \item dùng để tạo ra dữ liệu mới
+    \item ví dụ:
+    \begin{itemize}
+        \item tạo ảnh con chó mới
+        \item sinh đoạn văn mô tả sản phẩm
+        \item viết mã nguồn theo yêu cầu
+    \end{itemize}
+\end{itemize}
+
+Kiến thức này giúp em hiểu rõ hơn bản chất của Generative AI: không chỉ nhận diện cái đã có, mà còn tạo ra cái mới.
+
+\subsection{Khi nào một hệ thống được coi là Generative AI?}
+
+Một cách phân biệt rất dễ nhớ từ khóa học là:
+
+\begin{itemize}
+    \item Nếu đầu ra là:
+    \begin{itemize}
+        \item số
+        \item nhãn
+        \item xác suất
+    \end{itemize}
+    \item[] \textrightarrow\ thường không phải Generative AI
+    \item Nếu đầu ra là:
+    \begin{itemize}
+        \item văn bản
+        \item hình ảnh
+        \item âm thanh
+        \item video
+    \end{itemize}
+    \item[] \textrightarrow\ đó là Generative AI
+\end{itemize}
+
+Cách phân biệt này rất thực tế, giúp người mới dễ nhận biết giữa AI truyền thống và AI tạo sinh.
+
+\subsection{Transformer và vai trò trong Generative AI}
+
+Khóa học nhấn mạnh rằng sức mạnh của Generative AI hiện đại đến từ Transformer.
+
+Transformer là kiến trúc mô hình đã tạo nên cuộc cách mạng trong lĩnh vực xử lý ngôn ngữ tự nhiên. Ở mức cơ bản, Transformer gồm:
+\begin{itemize}
+    \item Encoder: mã hóa đầu vào
+    \item Decoder: giải mã để tạo đầu ra
+\end{itemize}
+
+Điều em học được:
+\begin{itemize}
+    \item Transformer là nền tảng của các mô hình ngôn ngữ lớn hiện nay
+    \item nhờ Transformer, AI có thể hiểu ngữ cảnh tốt hơn và tạo nội dung tự nhiên hơn
+\end{itemize}
+
+\subsection{Hallucination và hạn chế của Generative AI}
+
+Một điểm rất quan trọng khóa học có đề cập là hiện tượng hallucination.
+
+Hallucination là khi mô hình tạo ra nội dung:
+\begin{itemize}
+    \item vô nghĩa
+    \item sai ngữ pháp
+    \item không chính xác
+    \item gây hiểu nhầm
+\end{itemize}
+
+Nguyên nhân có thể do:
+\begin{itemize}
+    \item thiếu dữ liệu
+    \item dữ liệu bẩn hoặc nhiễu
+    \item thiếu ngữ cảnh
+    \item thiếu ràng buộc khi đặt prompt
+\end{itemize}
+
+Qua phần này, em nhận ra rằng Generative AI rất mạnh, nhưng không phải lúc nào cũng đúng, vì vậy người dùng vẫn cần kiểm tra và đánh giá kết quả cẩn thận.
+
+\subsection{Prompt và Prompt Design}
+
+Khóa học cũng cho thấy vai trò quan trọng của prompt.
+
+\begin{itemize}
+    \item Prompt là đoạn văn bản đầu vào mà người dùng cung cấp cho mô hình
+    \item Prompt design là cách thiết kế prompt để mô hình tạo ra đầu ra tốt hơn
+\end{itemize}
+
+Điều em học được:
+\begin{itemize}
+    \item chất lượng đầu ra phụ thuộc rất nhiều vào cách đặt câu hỏi
+    \item prompt càng rõ ràng, đầy đủ ngữ cảnh và ràng buộc thì kết quả càng tốt
+\end{itemize}
+
+Đây là kỹ năng rất thực tế khi sử dụng các công cụ AI hiện nay.
+
+\subsection{Các loại mô hình Generative AI phổ biến}
+
+Khóa học giới thiệu nhiều loại mô hình tùy theo dạng input và output.
+
+\subsubsection{Text-to-Text}
+
+\begin{itemize}
+    \item đầu vào là văn bản
+    \item đầu ra cũng là văn bản
+    \item ứng dụng:
+    \begin{itemize}
+        \item dịch ngôn ngữ
+        \item tóm tắt
+        \item hỏi đáp
+        \item viết lại nội dung
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Text-to-Image}
+
+\begin{itemize}
+    \item đầu vào là văn bản
+    \item đầu ra là hình ảnh
+    \item ứng dụng:
+    \begin{itemize}
+        \item tạo ảnh theo mô tả
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Text-to-Video}
+
+\begin{itemize}
+    \item đầu vào là văn bản
+    \item đầu ra là video
+\end{itemize}
+
+\subsubsection{Text-to-3D}
+
+\begin{itemize}
+    \item đầu vào là mô tả văn bản
+    \item đầu ra là vật thể 3D
+\end{itemize}
+
+\subsubsection{Text-to-Task}
+
+\begin{itemize}
+    \item đầu vào là văn bản
+    \item đầu ra là hành động / tác vụ
+    \item ví dụ:
+    \begin{itemize}
+        \item điều hướng giao diện
+        \item tìm kiếm
+        \item thao tác với tài liệu
+    \end{itemize}
+\end{itemize}
+
+Qua đó, em hiểu rằng Generative AI không chỉ giới hạn ở chatbot hay viết văn bản, mà còn mở rộng sang nhiều loại nội dung và tác vụ khác nhau.
+
+\subsection{Foundation Models}
+
+Một khái niệm trọng tâm khác là Foundation Model.
+
+Foundation model là:
+\begin{itemize}
+    \item mô hình AI lớn
+    \item được huấn luyện trước trên lượng dữ liệu khổng lồ
+    \item được thiết kế để có thể fine-tune cho nhiều tác vụ khác nhau
+\end{itemize}
+
+Ví dụ các tác vụ:
+\begin{itemize}
+    \item sentiment analysis
+    \item image captioning
+    \item object recognition
+\end{itemize}
+
+Điều em học được:
+\begin{itemize}
+    \item foundation models là nền móng cho nhiều ứng dụng AI hiện đại
+    \item thay vì xây mô hình từ đầu, ta có thể tận dụng mô hình nền tảng rồi tinh chỉnh cho bài toán cụ thể
+\end{itemize}
+
+Đây là cách tiếp cận tiết kiệm thời gian và tài nguyên hơn rất nhiều.
+
+\subsection{Ứng dụng thực tế của Generative AI}
+
+Khóa học cho thấy Generative AI có rất nhiều ứng dụng thực tế.
+
+\subsubsection{Tạo nội dung}
+
+\begin{itemize}
+    \item viết văn bản
+    \item tạo hình ảnh
+    \item tạo video
+    \item tạo âm thanh
+\end{itemize}
+
+\subsubsection{Hỗ trợ lập trình}
+
+Generative AI có thể:
+\begin{itemize}
+    \item sinh mã nguồn
+    \item sửa lỗi code
+    \item giải thích code từng dòng
+    \item viết truy vấn SQL
+    \item chuyển đổi code giữa các ngôn ngữ
+    \item tạo tài liệu kỹ thuật và hướng dẫn sử dụng
+\end{itemize}
+
+Đây là phần em thấy đặc biệt hữu ích vì cho thấy AI có thể hỗ trợ trực tiếp cho công việc phát triển phần mềm.
+
+\subsubsection{Ứng dụng doanh nghiệp}
+
+\begin{itemize}
+    \item chatbot hỗ trợ khách hàng
+    \item trợ lý số
+    \item công cụ tìm kiếm nội bộ
+    \item xây dựng knowledge base
+    \item phân tích cảm xúc khách hàng
+    \item phát hiện gian lận
+    \item hỗ trợ ra quyết định
+\end{itemize}
+
+\subsection{Hệ sinh thái Google Cloud cho Generative AI}
+
+Khóa học còn giới thiệu các công cụ của Google Cloud:
+
+\subsubsection{Vertex AI Studio}
+
+\begin{itemize}
+    \item khám phá mô hình
+    \item tùy chỉnh mô hình
+    \item fine-tune
+    \item deploy vào production
+\end{itemize}
+
+\subsubsection{Vertex AI Agent Builder}
+
+\begin{itemize}
+    \item xây chatbot, search engine, digital assistant
+    \item ít hoặc không cần code
+    \item phù hợp với cả người chưa có kinh nghiệm machine learning
+\end{itemize}
+
+\subsubsection{Gemini}
+
+\begin{itemize}
+    \item mô hình multimodal
+    \item hiểu được:
+    \begin{itemize}
+        \item text
+        \item image
+        \item audio
+        \item code
+    \end{itemize}
+\end{itemize}
+
+\subsubsection{Model Garden}
+
+\begin{itemize}
+    \item kho mô hình được cập nhật liên tục
+    \item giúp lựa chọn foundation model phù hợp với từng use case
+\end{itemize}
+
+Qua phần này, em hiểu rằng Google không chỉ cung cấp lý thuyết, mà còn có hệ sinh thái công cụ hỗ trợ triển khai thực tế khá đầy đủ.
+
+\subsection{Những điều em học được sau khóa học}
+
+Sau khi học xong khóa này, em rút ra được những điểm quan trọng sau:
+
+\subsubsection{Hiểu rõ bản chất của Generative AI}
+
+Em hiểu rằng Generative AI là AI tạo sinh nội dung mới, khác với các hệ thống AI chỉ dùng để phân loại hoặc dự đoán.
+
+\subsubsection{Nắm được mối quan hệ giữa AI, ML, Deep Learning và Generative AI}
+
+Điều này giúp em có nền tảng tốt hơn để học các chủ đề nâng cao sau này.
+
+\subsubsection{Biết được cách Generative AI hoạt động}
+
+Em hiểu khái niệm training, prompt, statistical model, transformer và hallucination.
+
+\subsubsection{Biết được các loại mô hình phổ biến}
+
+Em đã phân biệt được:
+\begin{itemize}
+    \item text-to-text
+    \item text-to-image
+    \item text-to-video
+    \item text-to-task
+    \item foundation model
+\end{itemize}
+
+\subsubsection{Thấy được giá trị thực tiễn của AI}
+
+Khóa học không chỉ nói lý thuyết mà còn cho thấy AI có thể ứng dụng trong:
+\begin{itemize}
+    \item sáng tạo nội dung
+    \item giáo dục
+    \item doanh nghiệp
+    \item lập trình
+    \item chăm sóc khách hàng
+\end{itemize}
+
+\subsubsection{Nhận thức được cả tiềm năng và hạn chế}
+
+Generative AI rất mạnh, nhưng vẫn có thể tạo ra thông tin sai, nên người dùng cần có tư duy kiểm chứng.
