@@ -1,0 +1,140 @@
+% !TEX program = xelatex
+\documentclass[14pt, a4paper]{article}
+\usepackage[a4paper,tmargin=2cm, bmargin=2cm, lmargin=3cm, rmargin=2.0cm]{geometry}
+\usepackage{booktabs}
+\usepackage{anyfontsize}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage[vietnamese]{babel}
+\usepackage{indentfirst}
+\usepackage{color}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{graphics}
+\usepackage{graphicx}
+\usepackage{longtable, makecell, multirow, booktabs}
+\usepackage{lscape}
+\usepackage{pdflscape}
+\usepackage{everypage}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{fontspec}
+\usepackage[thmmarks, amsmath]{ntheorem}
+\usepackage{mdframed}
+\usepackage{array}
+\usepackage{arydshln}
+\usepackage{pgfgantt}
+\usepackage[ruled,vlined,linesnumbered,resetcount,algosection]{algorithm2e}
+\setmainfont{Arial}
+\usepackage{unicode-math}
+\setmathfont{texgyretermes-math.otf}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{comment}
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    citecolor=blue,
+    urlcolor=blue,
+    pdfborder={0 0 0},
+}
+\usepackage{framed}
+\definecolor{barblue}{RGB}{153,204,254}
+\definecolor{groupblue}{RGB}{51,102,254}
+\definecolor{linkred}{RGB}{165,0,33}
+\setganttlinklabel{s-s}{START-TO-START}
+\setganttlinklabel{f-s}{FINISH-TO-START}
+\setganttlinklabel{f-f}{FINISH-TO-FINISH}
+\sffamily
+\usepackage[export]{adjustbox}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{calc}
+\usepackage{listings}
+\newcommand{\Lpagenumber}{\ifdim\textwidth=\linewidth\else\bgroup
+  \dimendef\margin=0
+  \ifodd\value{page}\margin=\oddsidemargin
+  \else\margin=\evensidemargin
+  \fi
+  \raisebox{\dimexpr -\topmargin-\headheight-\headsep-0.5\linewidth}[0pt][0pt]{%
+    \rlap{\hspace{\dimexpr \margin+\textheight+\footskip}%
+    \llap{\rotatebox{90}{\thepage}}}}%
+\egroup\fi}
+\AddEverypageHook{\Lpagenumber}
+
+\renewcommand{\thesection}{\arabic{section}}
+\titlespacing{\section}{0pt}{*1.6}{0.3em}
+\titleformat{\section}{\bfseries\large}{Chương\ \thesection.}{0.35em}{}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+\titleformat{\subsection}{\bfseries\large}{\thesubsection.}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{*1.0}{0.3em}
+\titleformat{\subsubsection}{\bfseries\normalsize}{\thesubsubsection.}{0.5em}{}
+
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{3}
+\renewcommand{\cftsecpresnum}{Chương~}
+\renewcommand{\cftsecaftersnum}{.\space}
+\cftsetindents{section}{0em}{7.8em}
+\setlength{\cftsecnumwidth}{7.8em}
+\cftsetindents{subsection}{1.5em}{3.2em}
+\setlength{\cftsubsecnumwidth}{3.2em}
+\cftsetindents{subsubsection}{4.7em}{4.6em}
+\setlength{\cftsubsubsecnumwidth}{4.6em}
+\renewcommand{\cftsecfont}{\normalfont}
+\renewcommand{\cftsecpagefont}{\normalfont}
+\renewcommand{\cftsubsecfont}{\normalfont}
+\renewcommand{\cftsubsecpagefont}{\normalfont}
+\renewcommand{\cftsubsubsecfont}{\normalfont\small}
+\renewcommand{\cftsubsubsecpagefont}{\normalfont\small}
+
+\renewcommand{\baselinestretch}{1.3}
+\renewcommand{\labelitemi}{$-$}
+\renewcommand{\labelitemii}{$+$}
+
+\usepackage{scrextend}
+\changefontsizes{13pt}
+
+\renewcommand{\contentsname}{MỤC LỤC}
+\renewcommand{\listtablename}{DANH SÁCH BẢNG}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\figurename}{Hình}
+
+\usepackage{textcomp}
+\usepackage{listings,cleveref}
+\usepackage{xcolor}
+\usepackage{filecontents}
+\theoremheaderfont{\bfseries\upshape}
+\theorembodyfont{\normalfont}
+\theoremstyle{break}
+\theoremseparator{\smallskip}
+\newtheorem{defi}{Định nghĩa}[section]
+\theoremstyle{break}
+\theoremseparator{\smallskip}
+\newtheorem{example}[defi]{Ví dụ}
+\DeclareMathOperator*{\argmax}{argmax}
+\DeclareMathOperator*{\argmin}{argmin}
+\newcommand{\source}[1]{\caption*{Nguồn: {#1}} }
+\newcommand{\secref}[1]{\autoref{#1}. \nameref{#1}}
+\newcommand{\myparagraph}[1]{\paragraph{#1}\mbox{}\\}
+\newcommand{\mysubparagraph}[1]{\subparagraph{#1}\mbox{}\\}
+\newcommand\vartextvisiblespace[1][.3em]{%
+  \mbox{\kern.1em\vrule height.3ex}%
+  \vbox{\hrule width#1}%
+  \hbox{\vrule height.3ex}
+}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}m{#1}}
+
+\newcommand{\reporttitle}{}
+\begin{document}
+\pagenumbering{gobble}
+
+\renewcommand{\reporttitle}{LARGE LANGUAGE MODELS}
+\input{components/title}
+\pagenumbering{arabic}
+\input{components/course1}
+
+\end{document}

@@ -1,0 +1,468 @@
+\clearpage
+\section[Báo cáo khóa học Ứng dụng AI: Kỹ thuật Prompt với ChatGPT]{BÁO CÁO TÌM HIỂU KHÓA HỌC ỨNG DỤNG AI: KỸ THUẬT PROMPT VỚI CHATGPT}
+
+\subsection{Tổng quan khóa học}
+
+Khóa học này không chỉ dừng ở việc giới thiệu ChatGPT hay AI tạo sinh là gì, mà tập trung mạnh vào một kỹ năng rất thực tế: kỹ thuật prompt.
+
+Điểm giá trị nhất mình rút ra từ khóa là:
+\begin{itemize}
+    \item Hiểu bản chất cơ bản của AI tạo sinh và LLM
+    \item Hiểu vì sao chất lượng câu trả lời của ChatGPT phụ thuộc lớn vào cách đặt prompt
+    \item Học cách viết prompt từ đơn giản đến có cấu trúc
+    \item Học các prompt pattern cụ thể để dùng trong công việc thực tế
+    \item Biết cách kết hợp nhiều pattern thành super prompt
+\end{itemize}
+
+Nói ngắn gọn, đây là khóa học giúp chuyển từ mức:
+\begin{itemize}
+    \item “Biết dùng ChatGPT”
+\end{itemize}
+
+Sang mức:
+\begin{itemize}
+    \item “Biết điều khiển ChatGPT để tạo kết quả sát nhu cầu hơn”
+\end{itemize}
+
+\subsection{Những gì học được ở phần nền tảng}
+
+\subsubsection{Hiểu AI, GenAI và sự khác nhau với AI truyền thống}
+
+Phần đầu khóa học giúp người học nắm được:
+\begin{itemize}
+    \item AI là công nghệ mô phỏng một phần năng lực trí tuệ của con người
+    \item GenAI là nhánh AI có khả năng tạo ra nội dung mới
+    \item AI truyền thống thường dùng để:
+    \begin{itemize}
+        \item Phân loại
+        \item Nhận diện
+        \item Dự đoán
+    \end{itemize}
+    \item Còn GenAI có thể:
+    \begin{itemize}
+        \item Sinh văn bản
+        \item Tạo hình ảnh
+        \item Hỗ trợ sáng tạo nội dung
+    \end{itemize}
+\end{itemize}
+
+Điều này rất quan trọng với người mới, vì giúp hiểu ChatGPT không phải là “AI nói chuyện” đơn thuần, mà là sản phẩm của một lớp công nghệ tạo sinh mạnh hơn.
+
+\subsubsection{Hiểu LLM là gì và vì sao nó là nền tảng của ChatGPT}
+
+Khóa học giải thích rõ:
+\begin{itemize}
+    \item LLM (Large Language Model) là mô hình ngôn ngữ lớn
+    \item Được huấn luyện trên lượng dữ liệu khổng lồ
+    \item Có khả năng hiểu và sinh ra ngôn ngữ tự nhiên
+\end{itemize}
+
+Ngoài ra, khóa học còn giới thiệu:
+\begin{itemize}
+    \item Kiến trúc Transformer
+    \item Cơ chế self-attention
+    \item Vai trò của ngữ cảnh trong việc tạo phản hồi
+\end{itemize}
+
+Giá trị của phần này là giúp người học hiểu:
+\begin{itemize}
+    \item ChatGPT không “suy nghĩ” như con người
+    \item Nó phản hồi dựa trên mô hình xác suất ngôn ngữ
+    \item Nên cách đặt câu hỏi và cung cấp ngữ cảnh rất quan trọng
+\end{itemize}
+
+\subsubsection{Hiểu cơ chế tạo câu trả lời của ChatGPT}
+
+Một điểm rất đáng giá trong khóa là phần giải thích:
+\begin{itemize}
+    \item LLM tạo văn bản bằng cách dự đoán token tiếp theo
+    \item Quá trình này lặp lại liên tục để tạo thành câu, đoạn và bài hoàn chỉnh
+\end{itemize}
+
+Điều này giúp hiểu một bản chất rất quan trọng:
+\begin{itemize}
+    \item ChatGPT không lấy nguyên câu trả lời “có sẵn” từ trí nhớ kiểu con người
+    \item Mà xây câu trả lời từng bước dựa trên ngữ cảnh đầu vào
+\end{itemize}
+
+Từ đó rút ra bài học thực tế:
+\begin{itemize}
+    \item Prompt càng rõ và đúng hướng, mô hình càng dễ sinh ra đầu ra phù hợp
+    \item Prompt mơ hồ thì đầu ra dễ chung chung hoặc đi sai ý
+\end{itemize}
+
+\subsubsection{Hiểu về token và context window}
+
+Khóa học còn giải thích:
+\begin{itemize}
+    \item Mô hình không đọc văn bản theo số từ đơn giản, mà theo token
+    \item Mỗi mô hình có giới hạn context window
+    \item Tức là lượng ngữ cảnh mà nó có thể xử lý trong một lần
+\end{itemize}
+
+Đây là kiến thức rất thực tế khi dùng ChatGPT, vì nó giúp người học hiểu rằng:
+\begin{itemize}
+    \item Không thể đưa đầu vào dài vô hạn
+    \item Không phải cứ cho thật nhiều nội dung là AI sẽ làm tốt hơn
+    \item Đôi khi phải:
+    \begin{itemize}
+        \item Chia nhỏ tài liệu
+        \item Tóm tắt từng phần
+        \item Ưu tiên phần quan trọng
+    \end{itemize}
+\end{itemize}
+
+Đây là nền tảng quan trọng cho việc viết prompt hiệu quả.
+
+\subsection{Những gì học được về prompt cơ bản}
+
+\subsubsection{Prompt là công cụ giao tiếp với AI}
+
+Khóa học nhấn mạnh:
+\begin{itemize}
+    \item Prompt là công cụ giúp con người giao tiếp với LLM
+    \item Prompt chính là cách người dùng “giao việc” cho AI
+\end{itemize}
+
+Điều mình học được ở đây là:
+\begin{itemize}
+    \item Prompt không đơn thuần là một câu hỏi
+    \item Nó là cách định hướng:
+    \begin{itemize}
+        \item Mục tiêu
+        \item Ngữ cảnh
+        \item Đối tượng
+        \item Phong cách
+        \item Định dạng đầu ra
+    \end{itemize}
+\end{itemize}
+
+Đây là bước thay đổi tư duy rất quan trọng.
+
+\subsubsection{Prompt rõ ràng sẽ cho kết quả tốt hơn}
+
+Khóa học dùng nhiều ví dụ để cho thấy:
+\begin{itemize}
+    \item Prompt chung chung \textrightarrow\ đầu ra chung chung
+    \item Prompt rõ mục tiêu, đối tượng, phong cách \textrightarrow\ đầu ra sát nhu cầu hơn
+\end{itemize}
+
+Ví dụ:
+\begin{itemize}
+    \item Thay vì chỉ nói “viết bài về công nghệ”
+    \item Nên mô tả rõ:
+    \begin{itemize}
+        \item Chủ đề cụ thể
+        \item Đối tượng đọc
+        \item Bối cảnh
+        \item Phong cách mong muốn
+    \end{itemize}
+\end{itemize}
+
+Qua đó rút ra một nguyên lý quan trọng: chất lượng đầu ra của AI bắt đầu từ chất lượng prompt đầu vào.
+
+\subsubsection{Prompt tốt giống như một bản brief công việc}
+
+Một nội dung rất thực tế mà khóa học nhấn mạnh là:
+\begin{itemize}
+    \item Prompt hiệu quả không nên chỉ là câu hỏi ngắn
+    \item Mà nên giống như một brief công việc
+\end{itemize}
+
+Tức là prompt có thể bao gồm:
+\begin{itemize}
+    \item AI đang đóng vai gì
+    \item Đang làm cho ai
+    \item Cần tạo loại đầu ra nào
+    \item Phải theo phong cách nào
+    \item Có dữ liệu đầu vào gì
+    \item Có yêu cầu cấu trúc hay ràng buộc gì không
+\end{itemize}
+
+Đây là một cách nhìn rất hữu ích với người đi làm.
+
+\subsection{Những kỹ thuật prompt giá trị nhất học được từ phần Prompt Patterns}
+
+Đây là phần có giá trị thực hành cao nhất của khóa.
+
+\subsubsection{Persona Pattern}
+
+\begin{itemize}
+    \item Yêu cầu AI đóng vai một chuyên gia hoặc vai trò cụ thể
+    \item Ví dụ:
+    \begin{itemize}
+        \item Chuyên gia marketing
+        \item Chuyên gia dinh dưỡng
+        \item Chuyên gia bảo mật
+        \item Trưởng phòng kinh doanh
+    \end{itemize}
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Làm cho đầu ra có góc nhìn chuyên môn hơn
+    \item Phù hợp hơn với bối cảnh công việc
+\end{itemize}
+
+\textbf{Audience Persona Pattern}
+\begin{itemize}
+    \item Không chỉ xác định AI là ai
+    \item Mà còn xác định AI đang nói cho ai
+    \item Ví dụ:
+    \begin{itemize}
+        \item Giải thích cho người mới bắt đầu
+        \item Giải thích cho trẻ em 8 tuổi
+        \item Giải thích cho lãnh đạo doanh nghiệp
+    \end{itemize}
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Điều chỉnh độ khó, ngôn ngữ và phong cách phù hợp với người nhận
+\end{itemize}
+
+\subsubsection{Template Pattern}
+
+\begin{itemize}
+    \item Yêu cầu AI trả lời theo một mẫu có sẵn
+    \item Dùng placeholder để AI điền nội dung vào đúng vị trí
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Giữ định dạng đầu ra ổn định
+    \item Rất phù hợp với:
+    \begin{itemize}
+        \item Email mẫu
+        \item Báo cáo
+        \item Biểu mẫu
+        \item Nội dung lặp lại nhiều lần
+    \end{itemize}
+\end{itemize}
+
+Bài học rút ra:
+\begin{itemize}
+    \item Khi cần output đúng form, nên cho AI một template, không chỉ mô tả bằng lời
+\end{itemize}
+
+\subsubsection{Question Refinement Pattern}
+
+\begin{itemize}
+    \item Yêu cầu AI đề xuất một phiên bản tốt hơn của câu hỏi ban đầu
+    \item Giúp người dùng tinh chỉnh prompt trước khi nhận câu trả lời
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Cực kỳ hữu ích cho người mới
+    \item Giúp học cách đặt câu hỏi tốt hơn theo thời gian
+    \item Biến AI thành “người biên tập prompt”
+\end{itemize}
+
+Bài học quan trọng: đừng chỉ tối ưu câu trả lời, hãy tối ưu cả câu hỏi.
+
+\subsubsection{Cognitive Verifier Pattern}
+
+\begin{itemize}
+    \item Yêu cầu AI không trả lời ngay
+    \item Mà tự tạo ra các câu hỏi phụ cần thiết
+    \item Sau đó mới tổng hợp câu trả lời cuối
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Giúp AI xử lý bài toán phức tạp chính xác hơn
+    \item Giảm trả lời vội vàng khi thiếu dữ kiện
+    \item Rất phù hợp cho:
+    \begin{itemize}
+        \item Lập kế hoạch
+        \item Nấu ăn
+        \item Tư vấn
+        \item Chọn giải pháp
+        \item Bài toán nhiều điều kiện đầu vào
+    \end{itemize}
+\end{itemize}
+
+Bài học:
+\begin{itemize}
+    \item Với câu hỏi chưa đủ dữ kiện, AI nên “đào sâu” trước khi kết luận
+\end{itemize}
+
+\subsubsection{Flipped Interaction Pattern}
+
+\begin{itemize}
+    \item Đảo chiều tương tác:
+    \begin{itemize}
+        \item AI không trả lời ngay
+        \item Mà chủ động hỏi người dùng để thu thập thông tin
+    \end{itemize}
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Rất phù hợp khi người dùng chưa biết phải cung cấp gì từ đầu
+    \item Giúp biến AI thành:
+    \begin{itemize}
+        \item Người phỏng vấn
+        \item Người dẫn dắt
+        \item Người khai thác yêu cầu
+    \end{itemize}
+\end{itemize}
+
+Ứng dụng tốt cho:
+\begin{itemize}
+    \item Lập kế hoạch
+    \item Chẩn đoán vấn đề
+    \item Tư vấn
+    \item Học tập
+    \item Brainstorm
+\end{itemize}
+
+\subsubsection{Context Manager Pattern}
+
+\begin{itemize}
+    \item Giúp người dùng kiểm soát ngữ cảnh AI cần chú ý
+    \item Chỉ rõ:
+    \begin{itemize}
+        \item Điều gì cần xem xét
+        \item Điều gì cần bỏ qua
+        \item Khi nào nên reset cuộc trò chuyện
+    \end{itemize}
+\end{itemize}
+
+Giá trị:
+\begin{itemize}
+    \item Giảm nhiễu
+    \item Tránh lan man
+    \item Rất hữu ích khi hội thoại dài hoặc bài toán có nhiều chiều
+\end{itemize}
+
+Bài học:
+\begin{itemize}
+    \item Không phải cứ cho AI nhiều ngữ cảnh là tốt
+    \item Điều quan trọng là cho đúng ngữ cảnh
+\end{itemize}
+
+\subsection{Điều giá trị nhất: biết kết hợp pattern để tạo Super Prompt}
+
+Phần cuối khóa học không dừng ở việc học từng pattern riêng lẻ, mà tiến thêm một bước:
+\begin{itemize}
+    \item Kết hợp nhiều pattern để tạo ra một super prompt
+\end{itemize}
+
+\subsubsection{Super Prompt 1}
+
+Cho thấy một prompt mạnh có thể kết hợp:
+\begin{itemize}
+    \item Vai trò
+    \item Nhiệm vụ cụ thể
+    \item Cấu trúc đầu ra
+    \item Giới hạn độ dài
+    \item Mục tiêu đo lường được
+\end{itemize}
+
+Điều này rất hữu ích cho các bài toán công việc thực tế như:
+\begin{itemize}
+    \item Lập kế hoạch marketing
+    \item Viết proposal
+    \item Xây dựng kế hoạch hành động
+\end{itemize}
+
+\subsubsection{Super Prompt 2}
+
+Khóa học còn đưa ra một framework mạnh hơn, gồm:
+\begin{itemize}
+    \item Role
+    \item Skills
+    \item Constraints
+    \item Context
+\end{itemize}
+
+Tức là thay vì viết một prompt tự do, người dùng có thể thiết kế prompt như một bản đặc tả vận hành cho AI.
+
+Giá trị lớn nhất của phần này là:
+\begin{itemize}
+    \item Giúp prompt ổn định hơn
+    \item Dễ tái sử dụng
+    \item Dễ kiểm soát
+    \item Phù hợp để xây:
+    \begin{itemize}
+        \item Trợ lý nội bộ
+        \item Chatbot theo tài liệu
+        \item Trợ lý viết nội dung
+        \item Prompt dùng lặp lại cho công việc chuyên môn
+    \end{itemize}
+\end{itemize}
+
+\subsection{Những điều cốt lõi mình hiểu được sau khóa học}
+
+Sau khi xem toàn bộ nội dung có txt, những điều giá trị nhất mình thấy người học mới sẽ hiểu được là:
+
+\subsubsection{ChatGPT không “thông minh kiểu con người”}
+
+Nó hoạt động dựa trên:
+\begin{itemize}
+    \item Mô hình ngôn ngữ
+    \item Token
+    \item Ngữ cảnh
+    \item Xác suất
+\end{itemize}
+
+Điều này giúp dùng AI tỉnh táo hơn và bớt kỳ vọng sai.
+
+\subsubsection{Prompt là yếu tố quyết định đầu ra}
+
+Cùng một công cụ AI, người viết prompt tốt sẽ nhận được kết quả tốt hơn nhiều.
+
+\subsubsection{Prompting là một kỹ năng, không phải mẹo vặt}
+
+Không có một câu prompt thần kỳ cho mọi bài toán. Điều quan trọng là:
+\begin{itemize}
+    \item Biết mục tiêu
+    \item Biết chọn pattern
+    \item Biết thêm ngữ cảnh
+    \item Biết giới hạn đầu ra
+    \item Biết tinh chỉnh
+\end{itemize}
+
+\subsubsection{Muốn dùng AI cho công việc thật, phải viết prompt như giao việc}
+
+Prompt nên giống:
+\begin{itemize}
+    \item Brief
+    \item Yêu cầu công việc
+    \item Đặc tả đầu ra
+\end{itemize}
+
+Chứ không chỉ là một câu hỏi mơ hồ.
+
+\subsubsection{Các pattern giúp biến ChatGPT thành công cụ làm việc thực thụ}
+
+Nhờ prompt pattern, AI không chỉ trả lời “cho vui”, mà có thể:
+\begin{itemize}
+    \item Làm việc theo vai trò
+    \item Theo cấu trúc
+    \item Theo quy trình hỏi đáp
+    \item Theo ngữ cảnh giới hạn
+    \item Theo khung lặp lại
+\end{itemize}
+
+\subsection{Kết luận}
+
+Khóa học “Ứng dụng AI: Kỹ thuật Prompt với ChatGPT” có giá trị lớn nhất ở chỗ giúp người học đi từ:
+\begin{itemize}
+    \item Hiểu AI, GenAI, LLM là gì
+    \item Hiểu bản chất của prompt
+    \item Biết cách thiết kế prompt có cấu trúc để phục vụ công việc thực tế
+\end{itemize}
+
+Nếu nhìn theo hướng “học mới, học hiểu được những gì”, thì sau khóa này có thể rút ra:
+\begin{itemize}
+    \item Hiểu nền tảng cơ bản về AI tạo sinh và LLM
+    \item Hiểu vì sao AI trả lời như vậy
+    \item Hiểu giới hạn như token và context window
+    \item Hiểu prompt là cầu nối giữa người dùng và AI
+    \item Học được các prompt pattern quan trọng
+    \item Biết kết hợp pattern thành super prompt
+    \item Hình thành tư duy dùng ChatGPT như một công cụ làm việc có thể điều khiển được, không chỉ là chatbot hỏi đáp tự do
+\end{itemize}

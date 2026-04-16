@@ -14,3 +14,7 @@
 # Editor / local tool files
 .vscode/
 .bg-shell/
+
+# macOS/Windows noise
+.DS_Store
+Thumbs.db

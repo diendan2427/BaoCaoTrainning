@@ -1,304 +1,390 @@
-INTRODUCTION TO RESPONSIBLE AI
+Ứng dụng AI: Kỹ thuật Prompt với ChatGPT
 
- 1. Mở đầu
+ Theo hướng: học mới, học hiểu được những gì
 
- Trong những năm gần đây, trí tuệ nhân tạo ngày càng được ứng dụng rộng rãi trong công việc, sản phẩm công nghệ và đời
- sống hằng ngày. Tuy nhiên, bên cạnh những lợi ích to lớn mà AI mang lại, công nghệ này cũng đặt ra nhiều câu hỏi quan
- trọng liên quan đến độ an toàn, công bằng, minh bạch, quyền riêng tư và trách nhiệm của con người. Vì vậy, việc hiểu
- và áp dụng Responsible AI đã trở thành một yêu cầu cần thiết đối với các tổ chức và cá nhân tham gia phát triển hoặc
- sử dụng AI.
+ 1. Tổng quan khóa học
 
- Khóa học Introduction to Responsible AI giúp em hiểu được nền tảng quan trọng của việc phát triển và sử dụng AI có
- trách nhiệm. Đây không chỉ là một chủ đề về công nghệ, mà còn là một chủ đề liên quan đến đạo đức, quản trị, niềm tin
- và tác động xã hội. Qua khóa học, em hiểu rõ hơn rằng để AI thực sự mang lại lợi ích, công nghệ này cần được xây dựng
- và triển khai với sự cân nhắc cẩn thận ở mọi giai đoạn.
+ Khóa học này không chỉ dừng ở việc giới thiệu ChatGPT hay AI tạo sinh là gì, mà tập trung mạnh vào một kỹ năng rất
+ thực tế: kỹ thuật prompt.
 
- ────────────────────────────────────────────────────────────────────────────────
+ Điểm giá trị nhất mình rút ra từ khóa là:
+ - hiểu bản chất cơ bản của AI tạo sinh và LLM
+ - hiểu vì sao chất lượng câu trả lời của ChatGPT phụ thuộc lớn vào cách đặt prompt
+ - học cách viết prompt từ đơn giản đến có cấu trúc
+ - học các prompt pattern cụ thể để dùng trong công việc thực tế
+ - biết cách kết hợp nhiều pattern thành super prompt
 
- 2. Mục tiêu chính của khóa học
-
- Khóa học hướng đến việc giúp người học:
- - hiểu vì sao cần có các nguyên tắc AI trong tổ chức
- - nhận diện nhu cầu thực hành Responsible AI trong doanh nghiệp
- - hiểu rằng Responsible AI ảnh hưởng đến mọi quyết định trong toàn bộ vòng đời dự án AI
- - nhận ra rằng mỗi tổ chức có thể xây dựng các nguyên tắc AI phù hợp với giá trị và nhu cầu riêng của mình
- - hiểu vai trò của con người trong các quyết định liên quan đến AI
- - nhận thức được rằng AI có trách nhiệm không chỉ là vấn đề kỹ thuật mà còn là vấn đề đạo đức và tổ chức
+ Nói ngắn gọn, đây là khóa học giúp chuyển từ mức:
+ - “biết dùng ChatGPT”
+ sang mức:
+ - “biết điều khiển ChatGPT để tạo kết quả sát nhu cầu hơn”
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3. Những điều em học được từ khóa học
+ 2. Những gì học được ở phần nền tảng
 
- 3.1. Responsible AI là gì?
+ 2.1. Hiểu AI, GenAI và sự khác nhau với AI truyền thống
 
- Điều đầu tiên em học được là Responsible AI không có một định nghĩa duy nhất áp dụng cho mọi tổ chức. Không tồn tại
- một danh sách kiểm tra hay công thức cố định có thể dùng chung cho tất cả các doanh nghiệp.
+ Phần đầu khóa học giúp người học nắm được:
+ - AI là công nghệ mô phỏng một phần năng lực trí tuệ của con người
+ - GenAI là nhánh AI có khả năng tạo ra nội dung mới
+ - AI truyền thống thường dùng để:
+     - phân loại
+     - nhận diện
+     - dự đoán
+ - còn GenAI có thể:
+     - sinh văn bản
+     - tạo hình ảnh
+     - hỗ trợ sáng tạo nội dung
 
- Thay vào đó, mỗi tổ chức sẽ xây dựng AI principles riêng dựa trên:
- - sứ mệnh
- - giá trị
- - mục tiêu kinh doanh
- - cách họ muốn công nghệ phục vụ con người
-
- Tuy vậy, khóa học cũng chỉ ra rằng giữa các tổ chức thường có những chủ đề chung như:
- - minh bạch (transparency)
- - công bằng (fairness)
- - trách nhiệm giải trình (accountability)
- - quyền riêng tư (privacy)
-
- Qua đó, em hiểu rằng Responsible AI không phải là một khẩu hiệu chung chung, mà là cách tổ chức xác định và thực thi
- những giá trị của mình trong việc phát triển và sử dụng AI.
+ Điều này rất quan trọng với người mới, vì giúp hiểu ChatGPT không phải là “AI nói chuyện” đơn thuần, mà là sản phẩm
+ của một lớp công nghệ tạo sinh mạnh hơn.
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3.2. Vì sao cần Responsible AI?
+ 2.2. Hiểu LLM là gì và vì sao nó là nền tảng của ChatGPT
 
- Khóa học nhấn mạnh rằng AI đang ngày càng phổ biến và đã xuất hiện trong nhiều hoạt động hằng ngày như:
- - dự đoán giao thông
- - dự báo thời tiết
- - gợi ý nội dung trên nền tảng số
+ Khóa học giải thích rõ:
+ - LLM (Large Language Model) là mô hình ngôn ngữ lớn
+ - được huấn luyện trên lượng dữ liệu khổng lồ
+ - có khả năng hiểu và sinh ra ngôn ngữ tự nhiên
 
- Tuy nhiên, AI không phải là công nghệ hoàn hảo. Nếu không được xây dựng và triển khai đúng cách, AI có thể gây ra:
- - sai lệch
- - thiên vị
- - hậu quả ngoài ý muốn
- - tác động tiêu cực đến con người và xã hội
+ Ngoài ra, khóa học còn giới thiệu:
+ - kiến trúc Transformer
+ - cơ chế self-attention
+ - vai trò của ngữ cảnh trong việc tạo phản hồi
 
- Điều em học được ở đây là:
- - càng khi AI được ứng dụng rộng rãi, trách nhiệm trong việc phát triển và sử dụng AI càng quan trọng
- - không thể chỉ nhìn vào sự tiện lợi hay sức mạnh công nghệ mà bỏ qua những rủi ro tiềm ẩn
-
- ────────────────────────────────────────────────────────────────────────────────
-
- 3.3. Công nghệ phản chiếu xã hội
-
- Một nội dung rất sâu sắc mà khóa học đề cập là:
- Technology is a reflection of what exists in society.
-
- Điều này có nghĩa là:
- - AI không đứng ngoài xã hội
- - AI phản ánh những gì đã tồn tại trong dữ liệu, quy trình và các quyết định của con người
-
- Nếu xã hội hoặc dữ liệu có:
- - thành kiến
- - bất công
- - thiếu cân bằng
-
- thì AI có thể:
- - sao chép những vấn đề đó
- - thậm chí khuếch đại chúng mạnh hơn
-
- Qua đó, em hiểu rằng trách nhiệm trong AI không chỉ nằm ở bản thân mô hình, mà nằm ở cả:
- - dữ liệu
- - quy trình phát triển
- - người thiết kế
- - người ra quyết định
- - mục tiêu sử dụng công nghệ
+ Giá trị của phần này là giúp người học hiểu:
+ - ChatGPT không “suy nghĩ” như con người
+ - nó phản hồi dựa trên mô hình xác suất ngôn ngữ
+ - nên cách đặt câu hỏi và cung cấp ngữ cảnh rất quan trọng
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3.4. Con người mới là trung tâm của các quyết định trong AI
+ 2.3. Hiểu cơ chế tạo câu trả lời của ChatGPT
 
- Khóa học cũng giúp em nhận ra một hiểu lầm rất phổ biến:
- - nhiều người nghĩ máy móc là bên đưa ra quyết định chính
- - nhưng thực tế, con người mới là người ra quyết định ở mọi bước của hệ thống AI
+ Một điểm rất đáng giá trong khóa là phần giải thích:
+ - LLM tạo văn bản bằng cách dự đoán token tiếp theo
+ - quá trình này lặp lại liên tục để tạo thành câu, đoạn và bài hoàn chỉnh
 
- Con người là người:
- - tạo hoặc lựa chọn dữ liệu huấn luyện
- - thiết kế mô hình
- - triển khai hệ thống
- - quyết định AI sẽ được dùng ở đâu, như thế nào và cho mục đích gì
+ Điều này giúp hiểu một bản chất rất quan trọng:
+ - ChatGPT không lấy nguyên câu trả lời “có sẵn” từ trí nhớ kiểu con người
+ - mà xây câu trả lời từng bước dựa trên ngữ cảnh đầu vào
 
- Điều này rất quan trọng, vì nó cho thấy AI không tự nhiên trung lập.
- Các giá trị, ưu tiên và lựa chọn của con người luôn được “luồn” vào hệ thống AI từ đầu đến cuối.
-
- ────────────────────────────────────────────────────────────────────────────────
-
- 3.5. Responsible AI cần được áp dụng trong toàn bộ vòng đời dự án
-
- Một điểm em học được rất rõ là Responsible AI không phải là việc chỉ làm ở cuối dự án hay ngay trước khi phát hành sản
- phẩm.
-
- Nó cần được xem xét ở mọi giai đoạn:
- - ý tưởng
- - thiết kế
- - phát triển
- - kiểm thử
- - triển khai
- - vận hành
- - bảo trì
- - cải tiến
-
- Điều này giúp em hiểu rằng AI có trách nhiệm là một quá trình xuyên suốt, không phải một bước “kiểm tra đạo đức” làm
- cho có ở cuối dự án.
+ Từ đó rút ra bài học thực tế:
+ - prompt càng rõ và đúng hướng, mô hình càng dễ sinh ra đầu ra phù hợp
+ - prompt mơ hồ thì đầu ra dễ chung chung hoặc đi sai ý
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3.6. Những use case có vẻ “vô hại” vẫn có thể gây ra vấn đề đạo đức
+ 2.4. Hiểu về token và context window
 
- Khóa học nhấn mạnh rằng Responsible AI không chỉ cần cho các ứng dụng dễ gây tranh cãi, mà còn rất cần thiết với cả
- những trường hợp:
- - tưởng như đơn giản
- - có mục đích tốt
- - không mang vẻ ngoài “nguy hiểm”
+ Khóa học còn giải thích:
+ - mô hình không đọc văn bản theo số từ đơn giản, mà theo token
+ - mỗi mô hình có giới hạn context window
+ - tức là lượng ngữ cảnh mà nó có thể xử lý trong một lần
 
- Ngay cả các ứng dụng như vậy vẫn có thể:
- - gây ra hậu quả ngoài ý muốn
- - không mang lại lợi ích như kỳ vọng
- - nảy sinh vấn đề đạo đức nếu không được cân nhắc kỹ
+ Đây là kiến thức rất thực tế khi dùng ChatGPT, vì nó giúp người học hiểu rằng:
+ - không thể đưa đầu vào dài vô hạn
+ - không phải cứ cho thật nhiều nội dung là AI sẽ làm tốt hơn
+ - đôi khi phải:
+     - chia nhỏ tài liệu
+     - tóm tắt từng phần
+     - ưu tiên phần quan trọng
 
- Qua đó, em hiểu rằng Responsible AI không nên chỉ áp dụng ở những dự án đặc biệt nhạy cảm, mà cần được xem là nguyên
- tắc chung cho mọi ứng dụng AI.
-
- ────────────────────────────────────────────────────────────────────────────────
-
- 3.7. Đạo đức và trách nhiệm không cản trở đổi mới, mà giúp AI tốt hơn
-
- Một bài học rất quan trọng mà khóa học truyền tải là:
- - đạo đức và trách nhiệm không chỉ là “điều đúng cần làm”
- - mà còn giúp AI được thiết kế theo cách có ích hơn cho con người
-
- Khi có trách nhiệm trong thiết kế và triển khai:
- - mô hình tốt hơn
- - sản phẩm đáng tin cậy hơn
- - người dùng an tâm hơn
- - tổ chức bền vững hơn
-
- Điều này làm em thay đổi góc nhìn:
- Responsible AI không phải là thứ làm chậm đổi mới, mà là điều giúp đổi mới diễn ra an toàn và bền vững hơn.
+ Đây là nền tảng quan trọng cho việc viết prompt hiệu quả.
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3.8. Niềm tin là yếu tố cốt lõi để AI thành công
+ 3. Những gì học được về prompt cơ bản
 
- Khóa học nhấn mạnh một thông điệp rất đáng nhớ:
- Responsible AI equals successful AI.
+ 3.1. Prompt là công cụ giao tiếp với AI
 
- Theo đó, nếu không xây dựng trách nhiệm vào trong sản phẩm AI, tổ chức có nguy cơ:
- - đánh mất niềm tin của khách hàng
- - khiến triển khai AI bị đình trệ
- - làm dự án thất bại
- - thậm chí gây hại cho các bên liên quan
+ Khóa học nhấn mạnh:
+ - prompt là công cụ giúp con người giao tiếp với LLM
+ - prompt chính là cách người dùng “giao việc” cho AI
 
- Điều em rút ra là:
- - thành công của AI không chỉ nằm ở hiệu năng kỹ thuật
- - mà còn nằm ở mức độ tin cậy, an toàn và được xã hội chấp nhận
+ Điều mình học được ở đây là:
+ - prompt không đơn thuần là một câu hỏi
+ - nó là cách định hướng:
+     - mục tiêu
+     - ngữ cảnh
+     - đối tượng
+     - phong cách
+     - định dạng đầu ra
 
- ────────────────────────────────────────────────────────────────────────────────
-
- 3.9. Vai trò của AI principles trong tổ chức
-
- Khóa học cho thấy các tổ chức như Google sử dụng AI principles như một framework để:
- - định hướng ra quyết định
- - tạo sự nhất quán trong các nhóm sản phẩm
- - xây dựng các quy trình đánh giá và review
-
- Em hiểu rằng các nguyên tắc AI:
- - không phải là câu trả lời sẵn cho mọi tình huống
- - không giúp né tránh những tranh luận khó
- - nhưng là nền tảng rất quan trọng để tổ chức biết:
-     - mình đại diện cho điều gì
-     - xây dựng công nghệ vì điều gì
-     - dùng AI theo định hướng nào
+ Đây là bước thay đổi tư duy rất quan trọng.
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3.10. Ba nguyên tắc AI được giới thiệu trong khóa học
+ 3.2. Prompt rõ ràng sẽ cho kết quả tốt hơn
 
- Khóa học giới thiệu ba nguyên tắc chính mà Google dùng để định hướng công việc của mình:
+ Khóa học dùng nhiều ví dụ để cho thấy:
+ - prompt chung chung → đầu ra chung chung
+ - prompt rõ mục tiêu, đối tượng, phong cách → đầu ra sát nhu cầu hơn
 
- ### 1. Bold innovation
+ Ví dụ:
+ - thay vì chỉ nói “viết bài về công nghệ”
+ - nên mô tả rõ:
+     - chủ đề cụ thể
+     - đối tượng đọc
+     - bối cảnh
+     - phong cách mong muốn
 
- - phát triển AI để hỗ trợ, trao quyền và truyền cảm hứng cho con người
- - thúc đẩy tiến bộ kinh tế
- - cải thiện cuộc sống
- - hỗ trợ khoa học và giải quyết các thách thức lớn của nhân loại
-
- ### 2. Responsible development and deployment
-
- - theo đuổi AI có trách nhiệm trong toàn bộ vòng đời AI
- - từ thiết kế, kiểm thử, triển khai đến cải tiến
-
- ### 3. Collaborative progress, together
-
- - tạo công cụ giúp người khác khai thác AI vì lợi ích cá nhân và cộng đồng
-
- Qua đó, em hiểu rằng nguyên tắc AI cần phải đủ cụ thể để ảnh hưởng đến:
- - nghiên cứu
- - phát triển sản phẩm
- - quyết định kinh doanh
- - quy trình tổ chức
+ Qua đó rút ra một nguyên lý quan trọng:
+ chất lượng đầu ra của AI bắt đầu từ chất lượng prompt đầu vào.
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 3.11. Quy trình đáng tin cậy quan trọng không kém quyết định cuối cùng
+ 3.3. Prompt tốt giống như một bản brief công việc
 
- Khóa học cũng đưa ra một góc nhìn rất hay:
- - trong các quyết định về Responsible AI, không phải lúc nào mọi người cũng đồng ý với nhau
- - nhưng điều quan trọng là phải có quy trình đủ mạnh để mọi người có thể tin tưởng
+ Một nội dung rất thực tế mà khóa học nhấn mạnh là:
+ - prompt hiệu quả không nên chỉ là câu hỏi ngắn
+ - mà nên giống như một brief công việc
 
- Nghĩa là:
- - kể cả khi không đồng ý với kết quả cuối cùng
- - con người vẫn có thể tin rằng quyết định đó được tạo ra từ một quy trình minh bạch, có đánh giá và có trách nhiệm
+ Tức là prompt có thể bao gồm:
+ - AI đang đóng vai gì
+ - đang làm cho ai
+ - cần tạo loại đầu ra nào
+ - phải theo phong cách nào
+ - có dữ liệu đầu vào gì
+ - có yêu cầu cấu trúc hay ràng buộc gì không
 
- Điều này cho thấy Responsible AI không chỉ là “chọn đúng”, mà còn là xây đúng quy trình để đi đến quyết định.
-
- ────────────────────────────────────────────────────────────────────────────────
-
- 4. Giá trị thực tế em rút ra sau khóa học
-
- Sau khi học xong khóa này, em rút ra những giá trị thực tế rất quan trọng:
-
- ### 4.1. Hiểu rằng AI không thể tách rời đạo đức và trách nhiệm
-
- AI không chỉ là vấn đề kỹ thuật. Nó luôn gắn với:
- - giá trị con người
- - tác động xã hội
- - niềm tin
- - trách nhiệm tổ chức
-
- ### 4.2. Nhận ra vai trò trung tâm của con người trong AI
-
- Con người không thể đổ toàn bộ trách nhiệm cho máy móc. Từ dữ liệu đến triển khai, con người vẫn là bên quyết định.
-
- ### 4.3. Có cái nhìn thực tế hơn về AI
-
- Khóa học giúp em hiểu rằng AI rất mạnh, nhưng không hoàn hảo. Nếu không có kiểm soát, công nghệ này có thể gây ra
- những hậu quả không mong muốn.
-
- ### 4.4. Hiểu rằng Responsible AI giúp AI thành công hơn
-
- Đây là bài học lớn nhất: trách nhiệm không làm AI yếu đi, mà giúp AI bền vững, đáng tin cậy và thành công hơn trong
- thực tế.
-
- ### 4.5. Có nền tảng để tiếp cận AI một cách chín chắn hơn
-
- Sau khóa học, em cảm thấy mình có nền tảng tốt hơn để:
- - nhìn nhận các dự án AI
- - đặt câu hỏi đúng
- - đánh giá rủi ro
- - và hiểu rằng việc ứng dụng AI cần được suy nghĩ kỹ từ nhiều góc độ
+ Đây là một cách nhìn rất hữu ích với người đi làm.
 
  ────────────────────────────────────────────────────────────────────────────────
 
- 5. Kết luận
+ 4. Những kỹ thuật prompt giá trị nhất học được từ phần Prompt Patterns
 
- Khóa học Introduction to Responsible AI đã giúp em hiểu rằng phát triển và sử dụng AI không chỉ là bài toán công nghệ,
- mà còn là bài toán về đạo đức, trách nhiệm, quy trình và niềm tin. Qua khóa học, em hiểu rõ hơn rằng AI có thể mang
- lại rất nhiều lợi ích, nhưng để công nghệ này thực sự phục vụ con người, nó cần được xây dựng với những nguyên tắc rõ
- ràng và được đánh giá cẩn thận ở mọi giai đoạn.
+ Đây là phần có giá trị thực hành cao nhất của khóa.
 
- Điều em học được quan trọng nhất là:
- - AI không tự quyết định một cách độc lập
- - con người mới là người chịu trách nhiệm cuối cùng
- - và chính vì vậy, con người cần có tư duy trách nhiệm khi tham gia phát triển, triển khai hoặc sử dụng AI
+ 4.1. Persona Pattern
 
- Theo em, khóa học này đặc biệt có giá trị vì nó giúp người học hình thành một góc nhìn chín chắn hơn về AI. Không chỉ
- nhìn AI như công cụ mạnh mẽ, mà còn nhìn nó như một công nghệ cần được kiểm soát đúng đắn để tạo ra lợi ích thực sự
- cho xã hội.
+ - yêu cầu AI đóng vai một chuyên gia hoặc vai trò cụ thể
+ - ví dụ:
+     - chuyên gia marketing
+     - chuyên gia dinh dưỡng
+     - chuyên gia bảo mật
+     - trưởng phòng kinh doanh
 
- Trong tương lai, em muốn tiếp tục tìm hiểu sâu hơn về:
- - fairness trong AI
- - đánh giá rủi ro và tác động của mô hình AI
- - governance trong các dự án AI
- - và cách đưa Responsible AI vào thực tế trong doanh nghiệp
+ Giá trị:
+ - làm cho đầu ra có góc nhìn chuyên môn hơn
+ - phù hợp hơn với bối cảnh công việc
+
+ ### Audience Persona Pattern
+
+ - không chỉ xác định AI là ai
+ - mà còn xác định AI đang nói cho ai
+ - ví dụ:
+     - giải thích cho người mới bắt đầu
+     - giải thích cho trẻ em 8 tuổi
+     - giải thích cho lãnh đạo doanh nghiệp
+
+ Giá trị:
+ - điều chỉnh độ khó, ngôn ngữ và phong cách phù hợp với người nhận
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 4.2. Template Pattern
+
+ - yêu cầu AI trả lời theo một mẫu có sẵn
+ - dùng placeholder để AI điền nội dung vào đúng vị trí
+
+ Giá trị:
+ - giữ định dạng đầu ra ổn định
+ - rất phù hợp với:
+     - email mẫu
+     - báo cáo
+     - biểu mẫu
+     - nội dung lặp lại nhiều lần
+
+ Bài học rút ra:
+ - khi cần output đúng form, nên cho AI một template, không chỉ mô tả bằng lời
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 4.3. Question Refinement Pattern
+
+ - yêu cầu AI đề xuất một phiên bản tốt hơn của câu hỏi ban đầu
+ - giúp người dùng tinh chỉnh prompt trước khi nhận câu trả lời
+
+ Giá trị:
+ - cực kỳ hữu ích cho người mới
+ - giúp học cách đặt câu hỏi tốt hơn theo thời gian
+ - biến AI thành “người biên tập prompt”
+
+ Bài học quan trọng:
+ đừng chỉ tối ưu câu trả lời, hãy tối ưu cả câu hỏi.
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 4.4. Cognitive Verifier Pattern
+
+ - yêu cầu AI không trả lời ngay
+ - mà tự tạo ra các câu hỏi phụ cần thiết
+ - sau đó mới tổng hợp câu trả lời cuối
+
+ Giá trị:
+ - giúp AI xử lý bài toán phức tạp chính xác hơn
+ - giảm trả lời vội vàng khi thiếu dữ kiện
+ - rất phù hợp cho:
+     - lập kế hoạch
+     - nấu ăn
+     - tư vấn
+     - chọn giải pháp
+     - bài toán nhiều điều kiện đầu vào
+
+ Bài học:
+ - với câu hỏi chưa đủ dữ kiện, AI nên “đào sâu” trước khi kết luận
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 4.5. Flipped Interaction Pattern
+
+ - đảo chiều tương tác:
+     - AI không trả lời ngay
+     - mà chủ động hỏi người dùng để thu thập thông tin
+
+ Giá trị:
+ - rất phù hợp khi người dùng chưa biết phải cung cấp gì từ đầu
+ - giúp biến AI thành:
+     - người phỏng vấn
+     - người dẫn dắt
+     - người khai thác yêu cầu
+
+ Ứng dụng tốt cho:
+ - lập kế hoạch
+ - chẩn đoán vấn đề
+ - tư vấn
+ - học tập
+ - brainstorm
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 4.6. Context Manager Pattern
+
+ - giúp người dùng kiểm soát ngữ cảnh AI cần chú ý
+ - chỉ rõ:
+     - điều gì cần xem xét
+     - điều gì cần bỏ qua
+     - khi nào nên reset cuộc trò chuyện
+
+ Giá trị:
+ - giảm nhiễu
+ - tránh lan man
+ - rất hữu ích khi hội thoại dài hoặc bài toán có nhiều chiều
+
+ Bài học:
+ - không phải cứ cho AI nhiều ngữ cảnh là tốt
+ - điều quan trọng là cho đúng ngữ cảnh
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 5. Điều giá trị nhất: biết kết hợp pattern để tạo Super Prompt
+
+ Phần cuối khóa học không dừng ở việc học từng pattern riêng lẻ, mà tiến thêm một bước:
+ - kết hợp nhiều pattern để tạo ra một super prompt
+
+ 5.1. Super Prompt 1
+
+ Cho thấy một prompt mạnh có thể kết hợp:
+ - vai trò
+ - nhiệm vụ cụ thể
+ - cấu trúc đầu ra
+ - giới hạn độ dài
+ - mục tiêu đo lường được
+
+ Điều này rất hữu ích cho các bài toán công việc thực tế như:
+ - lập kế hoạch marketing
+ - viết proposal
+ - xây dựng kế hoạch hành động
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 5.2. Super Prompt 2
+
+ Khóa học còn đưa ra một framework mạnh hơn, gồm:
+ - Role
+ - Skills
+ - Constraints
+ - Context
+
+ Tức là thay vì viết một prompt tự do, người dùng có thể thiết kế prompt như một bản đặc tả vận hành cho AI.
+
+ Giá trị lớn nhất của phần này là:
+ - giúp prompt ổn định hơn
+ - dễ tái sử dụng
+ - dễ kiểm soát
+ - phù hợp để xây:
+     - trợ lý nội bộ
+     - chatbot theo tài liệu
+     - trợ lý viết nội dung
+     - prompt dùng lặp lại cho công việc chuyên môn
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 6. Những điều cốt lõi mình hiểu được sau khóa học
+
+ Sau khi xem toàn bộ nội dung có txt, những điều giá trị nhất mình thấy người học mới sẽ hiểu được là:
+
+ ### 6.1. ChatGPT không “thông minh kiểu con người”
+
+ Nó hoạt động dựa trên:
+ - mô hình ngôn ngữ
+ - token
+ - ngữ cảnh
+ - xác suất
+
+ Điều này giúp dùng AI tỉnh táo hơn và bớt kỳ vọng sai.
+
+ ### 6.2. Prompt là yếu tố quyết định đầu ra
+
+ Cùng một công cụ AI, người viết prompt tốt sẽ nhận được kết quả tốt hơn nhiều.
+
+ ### 6.3. Prompting là một kỹ năng, không phải mẹo vặt
+
+ Không có một câu prompt thần kỳ cho mọi bài toán. Điều quan trọng là:
+ - biết mục tiêu
+ - biết chọn pattern
+ - biết thêm ngữ cảnh
+ - biết giới hạn đầu ra
+ - biết tinh chỉnh
+
+ ### 6.4. Muốn dùng AI cho công việc thật, phải viết prompt như giao việc
+
+ Prompt nên giống:
+ - brief
+ - yêu cầu công việc
+ - đặc tả đầu ra
+
+ chứ không chỉ là một câu hỏi mơ hồ.
+
+ ### 6.5. Các pattern giúp biến ChatGPT thành công cụ làm việc thực thụ
+
+ Nhờ prompt pattern, AI không chỉ trả lời “cho vui”, mà có thể:
+ - làm việc theo vai trò
+ - theo cấu trúc
+ - theo quy trình hỏi đáp
+ - theo ngữ cảnh giới hạn
+ - theo khung lặp lại
+
+ ────────────────────────────────────────────────────────────────────────────────
+
+ 7. Kết luận
+
+ Khóa học “Ứng dụng AI: Kỹ thuật Prompt với ChatGPT” có giá trị lớn nhất ở chỗ giúp người học đi từ:
+ - hiểu AI, GenAI, LLM là gì
+ đến
+ - hiểu bản chất của prompt
+ và cuối cùng là
+ - biết cách thiết kế prompt có cấu trúc để phục vụ công việc thực tế
+
+ Nếu nhìn theo hướng “học mới, học hiểu được những gì”, thì sau khóa này có thể rút ra:
+
+ - hiểu nền tảng cơ bản về AI tạo sinh và LLM
+ - hiểu vì sao AI trả lời như vậy
+ - hiểu giới hạn như token và context window
+ - hiểu prompt là cầu nối giữa người dùng và AI
+ - học được các prompt pattern quan trọng
+ - biết kết hợp pattern thành super prompt
+ - hình thành tư duy dùng ChatGPT như một công cụ làm việc có thể điều khiển được, không chỉ là chatbot hỏi đáp tự do
